@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+.env
+.claude/
+country_data.json
+屏幕截图*.png
+*.tmp

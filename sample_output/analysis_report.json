@@ -1,0 +1,45 @@
+{
+  "analysis": {
+    "doc_id": "analysis_sample_demo",
+    "file_path": "D:/AI_WorkSpace/sample_output/sample_doc.md",
+    "title": "AI技术在智能设备中的应用与展望",
+    "summary": "随着人工智能技术的快速发展，AI在智能设备领域的应用日益广泛。从AIoT生态到各类智能终端，AI正在深刻改变人们的生活方式。现代AI智能设备通常采用端云协同架构，在本地进行实时推理，在云端完成复杂模型训练。",
+    "language": "zh",
+    "word_count": 186,
+    "char_count": 506,
+    "reading_time_minutes": 0.6,
+    "keywords": [
+      {"keyword": "智能", "score": 0.0542},
+      {"keyword": "AI", "score": 0.0407},
+      {"keyword": "技术", "score": 0.0325},
+      {"keyword": "设备", "score": 0.0250},
+      {"keyword": "应用", "score": 0.0163},
+      {"keyword": "场景", "score": 0.0163},
+      {"keyword": "分析", "score": 0.0163},
+      {"keyword": "模型", "score": 0.0136},
+      {"keyword": "学习", "score": 0.0136},
+      {"keyword": "计算", "score": 0.0136},
+      {"keyword": "语音", "score": 0.0108},
+      {"keyword": "图像", "score": 0.0108},
+      {"keyword": "推荐", "score": 0.0108},
+      {"keyword": "预测", "score": 0.0108},
+      {"keyword": "边缘", "score": 0.0108}
+    ],
+    "topics": [
+      {"topic": "人工智能", "score": 0.875},
+      {"topic": "技术研发", "score": 0.333},
+      {"topic": "商业应用", "score": 0.143}
+    ],
+    "sentiment": {
+      "positive": 0.75,
+      "negative": 0.0,
+      "neutral": 0.25,
+      "overall_score": 0.75
+    },
+    "complexity_score": 0.325,
+    "readability_level": "easy-medium",
+    "sections_count": 5,
+    "references_count": 0
+  },
+  "generated_at": "2026-04-30 00:00:00"
+}
